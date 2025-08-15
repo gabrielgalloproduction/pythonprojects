@@ -1,0 +1,17 @@
+drink_speciale = "Digital Vodka"
+print (drink_speciale)
+drink_speciale = "TechnoWhiskey"
+print (drink_speciale)
+
+
+
+
+quantità_drink_speciale = 28
+print (quantità_drink_speciale)
+
+
+pub_aperto = True
+print (pub_aperto)
+
+stringa_inserita=input()
+print (stringa_inserita)
